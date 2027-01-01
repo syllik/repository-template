@@ -20,7 +20,7 @@ Press **Use this template** on GitHub, or:
 gh repo create <name> --template syllik/repository-template --private --clone
 ```
 
-Then replace this README, the licence and the links in `AGENTS.md`: they lead to the rules of syllik. What to set up next is
+Then replace this README, the licence, `.ai/context.md` and the links in `AGENTS.md`: they lead to the rules of syllik. What to set up next is
 in the [checklist for a new repository](https://github.com/syllik/ai-workflow/blob/master/docs/new-repository.md).
 
 ## Status
